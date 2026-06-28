@@ -1,0 +1,40 @@
+{
+  "name": "api-mock-lite",
+  "version": "0.1.0",
+  "description": "Start a tiny local mock API server from JSON.",
+  "type": "commonjs",
+  "bin": {
+    "api-mock-lite": "src/index.js"
+  },
+  "files": [
+    "src",
+    "examples",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node --test",
+    "check": "node --test && node src/index.js --help && node src/index.js --version",
+    "prepublishOnly": "npm run check"
+  },
+  "keywords": [
+    "cli",
+    "developer-tools",
+    "productivity"
+  ],
+  "author": "chuzu",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/chuzu/api-mock-lite.git"
+  },
+  "bugs": {
+    "url": "https://github.com/chuzu/api-mock-lite/issues"
+  },
+  "homepage": "https://github.com/chuzu/api-mock-lite#readme"
+}

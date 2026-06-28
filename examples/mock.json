@@ -1,0 +1,14 @@
+{
+  "GET /users": [
+    { "id": 1, "name": "Tom" },
+    { "id": 2, "name": "Ada" }
+  ],
+  "GET /health": {
+    "body": { "ok": true }
+  },
+  "POST /login": {
+    "status": 201,
+    "headers": { "x-mock": "api-mock-lite" },
+    "body": { "token": "fake-token" }
+  }
+}
